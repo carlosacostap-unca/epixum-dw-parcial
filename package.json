@@ -1,0 +1,39 @@
+{
+  "name": "epixum-dw-parcial",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:e2e": "next build && playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "pb:create-schema": "node tools/pocketbase-mcp/create-exam-schema.mjs",
+    "mcp:pocketbase": "node tools/pocketbase-mcp/server.mjs",
+    "openspec": "openspec",
+    "ops:list": "openspec list",
+    "ops:validate": "openspec validate --all"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "pocketbase": "^0.26.8",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@fission-ai/openspec": "^1.3.1",
+    "@playwright/test": "^1.59.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "8.5.14"
+  }
+}
